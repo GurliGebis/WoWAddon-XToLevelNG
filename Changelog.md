@@ -1,3 +1,6 @@
+# 12.1.7-20261202-1
+* Updated Retail TOC to match 12.1.7
+
 # 12.1.5-20261014-1
 * Updated Retail TOC to match 12.1.5
 
